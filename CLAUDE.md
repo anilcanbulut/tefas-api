@@ -127,8 +127,8 @@ tefas canary                 # 5 live requests, checks the API hasn't changed sh
 Tests must stay offline. `tests/test_client.py` swaps in a `NoThrottle` limiter — without it the
 real throttle adds 60 real seconds per retry.
 
-`canary` exits `0` clear, `1` new fields appeared, `2` something callers depend on is gone. It runs
-daily in GitHub Actions.
+`canary` exits `0` clear, `1` new fields appeared, `2` something callers depend on is gone. Nothing
+runs it on a schedule; run it by hand when you suspect TEFAS has changed.
 
 ## Not available from TEFAS
 

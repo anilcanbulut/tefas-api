@@ -293,8 +293,7 @@ OK    fees       2096 rows
 ```
 
 Exit codes are meant for cron and CI: `0` all clear, `1` new fields appeared (worth mapping, not
-worth paging anyone), `2` something callers depend on is gone. A daily GitHub Actions workflow is
-included at `.github/workflows/canary.yml`.
+worth paging anyone), `2` something callers depend on is gone.
 
 
 ## Request budget
